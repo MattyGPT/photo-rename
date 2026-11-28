@@ -1,0 +1,46 @@
+{
+  "sony|ilce-7cr": "Sony-a7CR",
+  "sony|ilce-7sm2": "Sony-a7S-II",
+  "sony|ilce-7m3": "Sony-a7-III",
+  "sony|ilce-7m4": "Sony-a7-IV",
+  "sony|slt-a55v": "Sony-A55",
+  "sony|dsc-rx100m5": "Sony-RX100-V",
+  "sony|dsc-t33": "Sony-DSC-T33",
+  "sony|dsc-w50": "Sony-DSC-W50",
+  "sony|dsc-w120": "Sony-DSC-W120",
+
+  "panasonic|dmc-gf1": "Panasonic-GF1",
+  "panasonic|dmc-tz5": "Panasonic-TZ5",
+  "panasonic|dmc-fz5": "Panasonic-FZ5",
+
+  "samsung|samsung-sm-g925a": "Samsung-Galaxy-S6-Edge",
+  "samsung|sm-g998u": "Samsung-Galaxy-S21-Ultra",
+  "samsung|galaxy s23 ultra": "Samsung-Galaxy-S23-Ultra",
+  "samsung|samsung-sm-n910a": "Samsung-Galaxy-Note-4",
+  "samsung|samsung-sgh-i337": "Samsung-Galaxy-S4",
+
+  "apple|ipad (5th generation)": "iPad-5th-Gen",
+  "apple|ipad (8th generation)": "iPad-8th-Gen",
+  "apple|ipad mini 4": "iPad-Mini-4",
+  "apple|ipad air 2": "iPad-Air-2",
+
+  "canon|canon eos rebel t5i": "Canon-EOS-Rebel-T5i",
+  "canon|canon eos digital rebel xs": "Canon-EOS-Rebel-XS",
+  "canon|canon eos-1d mark iii": "Canon-EOS-1D-Mark-III",
+
+  "eastman kodak company|kodak dx4530 zoom digital camera": "Kodak-DX4530",
+  "olympus optical co.,ltd|c860l,d360l": "Olympus-D360L",
+  "olympus imaging corp.|fe170,x760": "Olympus-FE170",
+  "casio computer co.,ltd.|ex-z60": "Casio-EX-Z60",
+  "htc|htc one x": "HTC-One-X",
+  "htc|one x": "HTC-One-X",
+  "nokia|nokia lumia 900": "Nokia-Lumia-900",
+  "pure digital technologies|legends | ea6044812379": "Flip-Video",
+  "motorola|motoe2(4g-lte)": "Moto-E2",
+  "motorola c.322.02.05.31.07|megapixel": "Motorola-Phone",
+  "qcom-aa|qcam-aa": "Android-Camera",
+  "vignette|vignette for android": "Android-Vignette",
+  "house of mars|house of mars pearla": "Pearla",
+  "dxo|dxo one": "DxO-ONE",
+  "oppo|oppo find x9 ultra": "OPPO-Find-X9-Ultra"
+}

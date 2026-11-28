@@ -1,0 +1,11 @@
+[Unit]
+Description=Run photo-rename incrementally every 12 hours
+
+[Timer]
+OnBootSec=10min
+OnUnitActiveSec=12h
+RandomizedDelaySec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

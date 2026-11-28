@@ -1,0 +1,8 @@
+[Unit]
+Description=Standardize newly added photos & videos in ~/photos from EXIF/QuickTime metadata
+
+[Service]
+Type=oneshot
+Nice=10
+IOSchedulingClass=idle
+ExecStart=%h/.local/bin/photo-rename --root %h/photos --incremental --min-age-sec 60 --notify

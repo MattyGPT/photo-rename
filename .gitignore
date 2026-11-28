@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+reports/
+skipped-cache.json
+*.jsonl
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mov
+*.mp4
+.DS_Store
